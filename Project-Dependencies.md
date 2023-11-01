@@ -24,7 +24,7 @@ The following additional dependencies are part of the project:
 
 6. **tailwindcss**
    - **Version**: ^3.3.3
-   - **Description**: A utility-first CSS framework for rapidly building custom designs.
+   - **Description**: A CSS framework for rapidly building custom designs.
 
 7. **vite**
    - **Version**: ^4.4.5
